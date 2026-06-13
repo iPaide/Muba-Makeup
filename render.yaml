@@ -2,10 +2,9 @@ services:
   - type: web
     name: muba-makeup
     runtime: static
-    branch: main
-    autoDeploy: true
     buildCommand: echo "Static site ready"
     staticPublishPath: .
+    autoDeployTrigger: commit
     headers:
       - path: /assets/*
         name: Cache-Control
